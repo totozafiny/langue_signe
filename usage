@@ -1,0 +1,18 @@
+Collecte de donnée: python 1_collecte.py
+Voir la qualité de données collectées: python qualite_donnees.py
+Entraienement : python 2_collecte.py
+Reconnaissange gestuelle en temps réel: python 3_temps_reel.py
+
+Avec frontend angular
+
+cd frontend
+npm install
+npx ng serve
+
+1. Lancer le serveur et api: uvicorn serveur:app --port 8000
+2. Lancer le serveur web : ng serve
+3. Tester l'appliction avec un navigateur : http://localhost:4200/
+
+
+
+

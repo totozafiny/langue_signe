@@ -1,0 +1,7 @@
+mediapipe==0.10.21
+numpy<2
+tensorflow==2.16.2
+keras==3.4.1
+scikit-learn
+fastapi
+uvicorn[standard]

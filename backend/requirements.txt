@@ -1,0 +1,7 @@
+mediapipe==0.10.21
+opencv-python
+numpy<2
+tensorflow==2.16.1
+scikit-learn
+fastapi
+uvicorn[standard]
