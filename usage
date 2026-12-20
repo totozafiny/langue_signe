@@ -15,4 +15,5 @@ npx ng serve
 
 
 
-
+voir toutes les dependences;
+python -c "import mediapipe, cv2, numpy, tensorflow, keras; print(mediapipe.__version__,cv2.__version__, numpy.__version__, tensorflow.__version__, keras.__version__)"
