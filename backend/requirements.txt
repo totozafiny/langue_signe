@@ -1,7 +1,3 @@
-
-
-
-
 mediapipe==0.10.21
 opencv-python==4.11.0.86
 numpy==1.26.4
@@ -10,9 +6,3 @@ keras==3.4.1
 scikit-learn
 fastapi
 uvicorn[standard]
-
-
-python -c "import mediapipe, cv2, numpy, tensorflow, keras; print(mediapipe.__version__,cv2.__version__, numpy.__version__, tensorflow.__version__, keras.__version__)"
-
-4.11.0
-4.11.0.86
