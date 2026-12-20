@@ -1,7 +1,29 @@
-Collecte de donnée: python 1_collecte.py
-Voir la qualité de données collectées: python qualite_donnees.py
-Entraienement : python 2_collecte.py
-Reconnaissange gestuelle en temps réel: python 3_temps_reel.py
+# Reconnaissance de gestes (bonjour / oui / non)
+
+## 1. Backend (Python 3.10 ou 3.11 recommandé)
+    cd backend
+    python -m venv venv && source venv/bin/activate     # Windows : venv\Scripts\activate
+    pip install -r requirements.txt
+
+    Voir toutes les dependences installées;
+python -c "import mediapipe, cv2, numpy, tensorflow, keras; print(mediapipe.__version__,cv2.__version__, numpy.__version__, tensorflow.__version__, keras.__version__)"
+
+
+    python 1_collecte.py        # enregistrer les gestes (q pour quitter)
+    python 2_entrainement.py    # entraîner le modèle -> models/model.keras
+    python 3_temps_reel.py      # tester avec la webcam (OpenCV)
+    uvicorn serveur:app --reload --port 8000   # API pour Angular
+
+## 2. Frontend Angular
+    #npm i -g @angular/cli
+    #ng new frontend --standalone --style=css --routing=false
+    cd frontend && ng serve     # http://localhost:4200
+
+
+1. Collecte de donnée: python 1_collecte.py
+2. Voir la qualité de données collectées: python qualite_donnees.py
+3. Entraienement : python 2_collecte.py
+4. Reconnaissange gestuelle en temps réel: python 3_temps_reel.py
 
 Avec frontend angular
 
@@ -15,5 +37,3 @@ npx ng serve
 
 
 
-voir toutes les dependences;
-python -c "import mediapipe, cv2, numpy, tensorflow, keras; print(mediapipe.__version__,cv2.__version__, numpy.__version__, tensorflow.__version__, keras.__version__)"
