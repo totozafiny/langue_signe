@@ -1,3 +1,9 @@
+#git remote -v
+#origin	https://github.com/totozafiny/langue_signe.git (fetch)
+#origin	https://github.com/totozafiny/langue_signe.git (push)
+
+
+
 # Reconnaissance de gestes (bonjour / oui / non)
 
 ## 1. Backend (Python 3.10 ou 3.11 recommandé)
