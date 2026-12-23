@@ -1,9 +1,9 @@
 # git remote -v
-# origin	https://github.com/totozafiny/langue_signe.git (fetch)
-# origin	https://github.com/totozafiny/langue_signe.git (push)
-# git add myfile
-# git commit -m"creation"
-# git push origin main
+    origin	https://github.com/totozafiny/langue_signe.git (fetch)
+    origin	https://github.com/totozafiny/langue_signe.git (push)
+    git add myfile
+    git commit -m"creation"
+    git push origin main
 
 
 # Reconnaissance de gestes (bonjour / oui / non)
