@@ -1,6 +1,9 @@
 #git remote -v
 #origin	https://github.com/totozafiny/langue_signe.git (fetch)
 #origin	https://github.com/totozafiny/langue_signe.git (push)
+#git add myfile
+#git commit -m"creation"
+#git push origin main
 
 
 # Reconnaissance de gestes (bonjour / oui / non)
@@ -37,5 +40,5 @@ Ce que fait le backend
     cd backend
     uvicorn serveur:app --reload --port 8000   # API pour Angular
 
-Ouvir un navigateur pour faire un test avecl'adresse: 
+Ouvir un navigateur pour faire un test avec l'adresse: 
 http://localhost:4200
